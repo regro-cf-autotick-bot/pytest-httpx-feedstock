@@ -1,5 +1,5 @@
 {% set name = "pytest-httpx" %}
-{% set version = "0.36.2" %}
+{% set version = "1.0.0" %}
 {% set python_min = "3.10" %}
 
 
@@ -8,8 +8,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 05a56527484f7f4e8c856419ea379b8dc359c36801c4992fdb330f294c690356
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
+  sha256: 38230a03c9853d61a5e1ee1e70dcf859f947c0201e747cb38d467bbc234d4e5f
 
 build:
   number: 0
